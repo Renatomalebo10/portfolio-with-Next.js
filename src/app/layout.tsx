@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { CVModalProvider } from "@/context/CVModalContext";
+import CVModal from "@/components/CVModal";
 
 export const metadata: Metadata = {
   title: "Renato Malebo — Full Stack Developer",
@@ -22,7 +24,12 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <CVModalProvider>
+          {children}
+          <CVModal />
+        </CVModalProvider>
+      </body>
     </html>
   );
 }

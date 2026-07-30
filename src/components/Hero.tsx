@@ -2,8 +2,13 @@
 
 import { Mail, MapPin, Download } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/icons/SocialIcons";
+import { cvFile } from "@/data/portfolio";
+import { useCVModal } from "@/context/CVModalContext";
+import Image from "next/image";
 
 export default function Hero() {
+  const { openCV } = useCVModal();
+
   return (
     <section
       id="hero"
@@ -46,14 +51,15 @@ export default function Hero() {
             >
               Ver Projectos
             </a>
-            <a
-              href="#"
+            <button
+              onClick={openCV}
               className="rounded-lg border border-white/15 px-6 py-3 text-[14.5px] font-semibold text-foreground hover:bg-white/5 transition-colors"
             >
               Ver CV
-            </a>
+            </button>
             <a
-              href="#"
+              href={cvFile.pdf}
+              download="CV_Renato_Malebo.pdf"
               className="inline-flex items-center gap-2 rounded-lg border border-accent-blue/50 px-6 py-3 text-[14.5px] font-semibold text-accent-blue hover:bg-accent-blue/10 transition-colors"
             >
               <Download size={16} />
@@ -101,7 +107,7 @@ export default function Hero() {
             </span>
 
             <div className="size-28 rounded-full bg-gradient-to-br from-accent-blue to-accent-purple grid place-items-center text-white font-display font-bold text-4xl shadow-[0_0_60px_-10px_rgba(139,92,246,0.6)]">
-              RM
+              <Image url="/public/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"/>
             </div>
             <p className="mt-6 text-[13px] tracking-widest text-muted">
               FOTO PROFISSIONAL

@@ -1,10 +1,14 @@
+export const cvFile = {
+  pdf: "/cv/CV_Renato_Malebo.pdf",
+  docx: "/cv/CV_Renato_Malebo.docx",
+};
+
 export const navLinks = [
   { label: "Sobre", href: "#sobre" },
   { label: "Stack", href: "#stack" },
   { label: "Projectos", href: "#projectos" },
   { label: "Certs", href: "#certs" },
   { label: "Experiência", href: "#experiencia" },
-  { label: "GitHub", href: "#github" },
   { label: "Contacto", href: "#contacto" },
 ];
 
@@ -127,20 +131,6 @@ export const experience = [
       "Formação técnica intensiva em tecnologias de informação e telecomunicações, aprofundando conhecimentos em redes, sistemas e desenvolvimento.",
     tags: ["TI", "Telecomunicações", "Redes"],
   },
-];
-
-export const githubStats = [
-  { icon: "FolderOpen", value: "12+", label: "Repositórios" },
-  { icon: "BarChart3", value: "200+", label: "Contribuições" },
-  { icon: "Save", value: "500+", label: "Commits" },
-  { icon: "Star", value: "10+", label: "Stars" },
-];
-
-export const githubLanguages = [
-  { label: "TypeScript", value: 42, color: "#4f7bff" },
-  { label: "JavaScript", value: 28, color: "#eab308" },
-  { label: "CSS", value: 16, color: "#38bdf8" },
-  { label: "HTML", value: 14, color: "#f97316" },
 ];
 
 export const contactMethods = [

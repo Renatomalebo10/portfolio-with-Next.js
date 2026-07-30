@@ -26,7 +26,7 @@ export default function Contact() {
     <section id="contacto" className="relative py-28 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <p className="section-eyebrow text-accent-blue text-[13px] font-semibold mb-3">
-          07 — CONTACTO
+          06 — CONTACTO
         </p>
         <h2 className="font-display font-bold text-4xl sm:text-5xl mb-4">
           Vamos Conversar

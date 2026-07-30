@@ -3,10 +3,12 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { navLinks } from "@/data/portfolio";
+import { useCVModal } from "@/context/CVModalContext";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { openCV } = useCVModal();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -47,12 +49,12 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden lg:block">
-          <a
-            href="#"
+          <button
+            onClick={openCV}
             className="inline-flex items-center rounded-lg border border-accent-blue/70 px-5 py-2 text-[14px] font-medium text-accent-blue hover:bg-accent-blue/10 transition-colors"
           >
             Ver CV
-          </a>
+          </button>
         </div>
 
         <button
@@ -79,12 +81,15 @@ export default function Navbar() {
               </li>
             ))}
             <li>
-              <a
-                href="#"
+              <button
+                onClick={() => {
+                  setOpen(false);
+                  openCV();
+                }}
                 className="inline-flex mt-2 items-center rounded-lg border border-accent-blue/70 px-5 py-2 text-[14px] font-medium text-accent-blue"
               >
                 Ver CV
-              </a>
+              </button>
             </li>
           </ul>
         </div>

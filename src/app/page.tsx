@@ -5,7 +5,6 @@ import Stack from "@/components/Stack";
 import Projects from "@/components/Projects";
 import Certifications from "@/components/Certifications";
 import Experience from "@/components/Experience";
-import GithubSection from "@/components/GithubSection";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -20,7 +19,6 @@ export default function Home() {
         <Projects />
         <Certifications />
         <Experience />
-        <GithubSection />
         <Contact />
       </main>
       <Footer />
