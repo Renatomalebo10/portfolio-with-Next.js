@@ -15,17 +15,15 @@ export const navLinks = [
 export const aboutBadges = [
   { icon: "Zap", label: "Frontend", color: "text-accent-blue" },
   { icon: "Settings", label: "Backend", color: "text-fuchsia-400" },
-  { icon: "Palette", label: "UI/UX", color: "text-orange-400" },
   { icon: "Rocket", label: "Performance", color: "text-emerald-400" },
-  { icon: "Search", label: "SEO", color: "text-amber-400" },
   { icon: "Smartphone", label: "Responsividade", color: "text-pink-400" },
   { icon: "Link2", label: "APIs REST", color: "text-sky-400" },
 ];
 
 export const aboutStats = [
-  { value: "2+", label: "ANOS DE EXP." },
-  { value: "10+", label: "PROJECTOS" },
-  { value: "5+", label: "CERTIFICAÇÕES" },
+  { value: "", label: "" },
+  { value: "", label: "" },
+  { value: "", label: "" },
 ];
 
 export const stack = [
@@ -33,15 +31,12 @@ export const stack = [
   { name: "CSS3", icon: "css3", color: "#2965F1" },
   { name: "JavaScript", icon: "javascript", color: "#F0DB4F" },
   { name: "TypeScript", icon: "typescript", color: "#3178C6" },
-  { name: "React", icon: "react", color: "#61DAFB" },
   { name: "Next.js", icon: "nextjs", color: "#FFFFFF" },
   { name: "Node.js", icon: "nodejs", color: "#3C873A" },
   { name: "Express.js", icon: "express", color: "#8FBCBB" },
   { name: "MySQL", icon: "mysql", color: "#00758F" },
   { name: "Git", icon: "git", color: "#F05032" },
   { name: "GitHub", icon: "github", color: "#E7EBF3" },
-  { name: "Tailwind CSS", icon: "tailwind", color: "#38BDF8" },
-  { name: "Figma", icon: "figma", color: "#A259FF" },
 ];
 
 export const projects = [
@@ -52,7 +47,7 @@ export const projects = [
     tags: ["Next.js", "TypeScript", "CSS"],
     image: "code",
     accent: "#4f7bff",
-    github: "https://github.com/renatoalebo",
+    github: "https://github.com/renatoalebo10",
     demo: "#",
   },
   {
@@ -69,7 +64,7 @@ export const projects = [
 
 export const certifications = [
   {
-    title: "Desenvolvimento Front-End",
+    title: "Desenvolvimento Front-End (Alura)",
     issuer: "Online",
     year: "2023",
     icon: "Monitor",
@@ -78,7 +73,7 @@ export const certifications = [
   },
   {
     title: "Next.js",
-    issuer: "Vercel / Udemy",
+    issuer: "Youtube / Udemy",
     year: "2023",
     icon: "Triangle",
     dot: "#ffffff",
@@ -86,7 +81,7 @@ export const certifications = [
   },
   {
     title: "HTML5 & CSS3",
-    issuer: "freeCodeCamp",
+    issuer: "Gustavo Ganabara",
     year: "2022",
     icon: "Globe",
     dot: "#f97316",
@@ -94,7 +89,7 @@ export const certifications = [
   },
   {
     title: "JavaScript",
-    issuer: "freeCodeCamp",
+    issuer: "Gustavo Ganabara",
     year: "2022",
     icon: "Zap",
     dot: "#eab308",
@@ -137,14 +132,14 @@ export const contactMethods = [
   {
     icon: "Mail",
     label: "Email",
-    value: "renato@email.com",
+    value: "renatomalebo73@email.com",
     href: "mailto:renato@email.com",
     color: "text-blue-400",
   },
   {
     icon: "Phone",
     label: "Telefone",
-    value: "+244 9XX XXX XXX",
+    value: "+244 929 192 184",
     href: "tel:+2449000000",
     color: "text-emerald-400",
   },
@@ -152,14 +147,14 @@ export const contactMethods = [
     icon: "Briefcase",
     label: "LinkedIn",
     value: "linkedin.com/in/renatoalebo",
-    href: "https://linkedin.com/in/renatoalebo",
+    href: "https://linkedin.com/in/renatomalebo",
     color: "text-orange-400",
   },
   {
     icon: "Github",
     label: "GitHub",
     value: "github.com/renatoalebo",
-    href: "https://github.com/renatoalebo",
+    href: "https://github.com/renatomalebo10",
     color: "text-pink-400",
   },
   {

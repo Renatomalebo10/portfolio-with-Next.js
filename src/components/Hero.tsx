@@ -106,9 +106,15 @@ export default function Hero() {
               Open to work
             </span>
 
-            <div className="size-28 rounded-full bg-gradient-to-br from-accent-blue to-accent-purple grid place-items-center text-white font-display font-bold text-4xl shadow-[0_0_60px_-10px_rgba(139,92,246,0.6)]">
-              <Image url="/public/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"/>
-            </div>
+            <div className="size-28 rounded-full overflow-hidden shadow-[0_0_60px_-10px_rgba(139,92,246,0.6)]">
+              <Image
+                src="/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"
+                alt="Renato Malebo"
+                width={112}
+                height={112}
+                className="w-full h-full object-cover"
+               />
+             </div>
             <p className="mt-6 text-[13px] tracking-widest text-muted">
               FOTO PROFISSIONAL
             </p>
