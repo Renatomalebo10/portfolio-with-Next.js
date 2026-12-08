@@ -36,7 +36,7 @@ export default function Hero() {
           </h1>
 
           <p className="font-display font-semibold text-2xl text-sky-400 mb-6">
-            Full Stack Developer
+            Full Stack Developer (Júnior)
           </p>
 
           <p className="text-muted text-[16.5px] leading-relaxed max-w-lg mb-9">
@@ -100,26 +100,19 @@ export default function Hero() {
           <div className="absolute -top-3 -left-3 size-6 border-t-2 border-l-2 border-accent-blue/40 rounded-tl-lg" aria-hidden />
           <div className="absolute -bottom-3 -right-3 size-6 border-b-2 border-r-2 border-accent-purple/40 rounded-br-lg" aria-hidden />
 
-          <div className="relative card p-10 flex flex-col items-center justify-center aspect-[4/5]">
-            <span className="absolute top-5 right-5 inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 border border-emerald-400/30 px-3 py-1 text-[11px] text-emerald-300">
+          <div className="relative card p-0 overflow-hidden aspect-[4/5]">
+            <span className="absolute top-5 right-5 z-10 inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 border border-emerald-400/30 px-3 py-1 text-[11px] text-emerald-300">
               <span className="size-1.5 rounded-full bg-emerald-400" />
               Open to work
             </span>
 
-            <div className="size-28 rounded-full overflow-hidden shadow-[0_0_60px_-10px_rgba(139,92,246,0.6)]">
-              <Image
-                src="/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"
-                alt="Renato Malebo"
-                width={112}
-                height={112}
-                className="w-full h-full object-cover"
-               />
-             </div>
-            <p className="mt-6 text-[13px] tracking-widest text-muted">
-              FOTO PROFISSIONAL
-            </p>
-
-            <span className="absolute bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2 inline-flex items-center gap-1.5 rounded-full bg-surface-2 border border-white/10 px-4 py-2 text-[13px] text-foreground whitespace-nowrap">
+            <Image
+              src="/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"
+              alt="Renato Malebo"
+              fill
+              className="object-cover"
+            />
+            <span className="absolute bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2 z-10 inline-flex items-center gap-1.5 rounded-full bg-surface-2 border border-white/10 px-4 py-2 text-[13px] text-foreground whitespace-nowrap">
               <MapPin size={13} className="text-red-400" />
               Luanda, Angola
             </span>

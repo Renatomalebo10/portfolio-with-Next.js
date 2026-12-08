@@ -32,9 +32,10 @@ export const stack = [
   { name: "JavaScript", icon: "javascript", color: "#F0DB4F" },
   { name: "TypeScript", icon: "typescript", color: "#3178C6" },
   { name: "Next.js", icon: "nextjs", color: "#FFFFFF" },
-  { name: "Node.js", icon: "nodejs", color: "#3C873A" },
-  { name: "Express.js", icon: "express", color: "#8FBCBB" },
   { name: "MySQL", icon: "mysql", color: "#00758F" },
+  { name: "React.js", icon: "react", color: "#61DAFB" },
+  { name: "Python", icon: "python", color: "#3776AB" },
+  { name: "Laravel", icon: "laravel", color: "#FF2D20" },
   { name: "Git", icon: "git", color: "#F05032" },
   { name: "GitHub", icon: "github", color: "#E7EBF3" },
 ];
@@ -57,12 +58,20 @@ export const projects = [
     tags: ["HTML", "CSS", "JavaScript"],
     image: "forest",
     accent: "#34d399",
-    github: "https://github.com/renatoalebo",
+    github: "https://github.com/renatoalebo10",
     demo: "#",
   },
 ];
 
 export const certifications = [
+  {
+    title: "IT Essentials",
+    issuer: "Cisco Networking Academy",
+    year: "2026",
+    icon: "Monitor",
+    dot: "#4f7bff",
+    side: "right",
+  },
   {
     title: "Desenvolvimento Front-End (Alura)",
     issuer: "Online",
@@ -106,6 +115,16 @@ export const certifications = [
 ];
 
 export const experience = [
+  {
+    company: "CDCI",
+    role: "Estagiário — Desenvolvimento de Software",
+    year: "2026 - Presente",
+    icon: "Briefcase",
+    roleColor: "text-emerald-400",
+    description:
+      "Estágio iniciado em 27 de agosto de 2026, focado na criação de software real, aprendendo e aplicando boas práticas de desenvolvimento.",
+    tags: ["Estágio", "Desenvolvimento", "Software Real"],
+  },
   {
     company: "Nossa Seguros",
     role: "Participante — Hackathon",
@@ -153,7 +172,7 @@ export const contactMethods = [
   {
     icon: "Github",
     label: "GitHub",
-    value: "github.com/renatoalebo",
+    value: "github.com/renatoalebo10",
     href: "https://github.com/renatomalebo10",
     color: "text-pink-400",
   },
