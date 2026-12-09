@@ -1,9 +1,15 @@
-import { Trophy, SatelliteDish } from "lucide-react";
+import { Trophy, SatelliteDish, Briefcase, Mail, Phone, MapPin } from "lucide-react";
+import { GithubIcon } from "@/components/icons/SocialIcons";
 import { experience } from "@/data/portfolio";
 
 const icons: Record<string, React.ComponentType<{ size?: number }>> = {
   Trophy,
   SatelliteDish,
+  Briefcase,
+  Mail,
+  Phone,
+  MapPin,
+  Github: GithubIcon,
 };
 
 export default function Experience() {
