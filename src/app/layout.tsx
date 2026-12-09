@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { CVModalProvider } from "@/context/CVModalContext";
 import CVModal from "@/components/CVModal";
+import CursorGlow from "@/components/background/CursorGlow";
 
 export const metadata: Metadata = {
   title: "Renato Malebo — Full Stack Developer",
@@ -26,7 +27,8 @@ export default function RootLayout({
       </head>
       <body className="antialiased">
         <CVModalProvider>
-          {children}
+          <CursorGlow />
+          <div className="relative z-10 min-h-screen">{children}</div>
           <CVModal />
         </CVModalProvider>
       </body>

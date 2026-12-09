@@ -1,10 +1,12 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { Mail, MapPin, Download } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/icons/SocialIcons";
 import { cvFile } from "@/data/portfolio";
 import { useCVModal } from "@/context/CVModalContext";
-import Image from "next/image";
+
+const Lanyard = dynamic(() => import("@/components/ui/Lanyard"), { ssr: false });
 
 export default function Hero() {
   const { openCV } = useCVModal();
@@ -12,7 +14,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden pt-[76px] min-h-screen flex flex-col justify-center"
+      className="relative overflow-visible pt-[76px] min-h-screen flex flex-col justify-center"
     >
       <div className="absolute inset-0 grid-backdrop" aria-hidden />
       <div
@@ -96,23 +98,35 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-sm animate-float-slow">
+        <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
           <div className="absolute -top-3 -left-3 size-6 border-t-2 border-l-2 border-accent-blue/40 rounded-tl-lg" aria-hidden />
           <div className="absolute -bottom-3 -right-3 size-6 border-b-2 border-r-2 border-accent-purple/40 rounded-br-lg" aria-hidden />
 
-          <div className="relative card p-0 overflow-hidden aspect-[4/5]">
-            <span className="absolute top-5 right-5 z-10 inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 border border-emerald-400/30 px-3 py-1 text-[11px] text-emerald-300">
+          <div className="relative h-[520px] sm:h-[600px] lg:h-[700px]">
+            <span className="absolute top-5 right-5 z-10 inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 border border-emerald-400/30 px-3 py-1 text-[11px] text-emerald-300 pointer-events-none">
               <span className="size-1.5 rounded-full bg-emerald-400" />
               Open to work
             </span>
 
-            <Image
-              src="/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"
-              alt="Renato Malebo"
-              fill
-              className="object-cover"
-            />
-            <span className="absolute bottom-5 left-1/2 -translate-x-1/2 translate-y-1/2 z-10 inline-flex items-center gap-1.5 rounded-full bg-surface-2 border border-white/10 px-4 py-2 text-[13px] text-foreground whitespace-nowrap">
+            <div className="absolute -inset-x-[18vw] -top-24 -bottom-16 lg:-inset-x-[12vw]">
+              <Lanyard
+                frontImage="/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"
+                backImage="/WhatsApp Image 2026-07-30 at 09.04.11.jpeg"
+                imageFit="cover"
+                cardColor="#0d1220"
+                strapColor="#4f7bff"
+                metal="silver"
+                finish="glossy"
+                size={0.42}
+                strapLength={0.45}
+                anchor="center"
+                interactive
+                intro
+                className="h-full w-full"
+              />
+            </div>
+
+            <span className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 inline-flex items-center gap-1.5 rounded-full bg-surface-2 border border-white/10 px-4 py-2 text-[13px] text-foreground whitespace-nowrap pointer-events-none">
               <MapPin size={13} className="text-red-400" />
               Luanda, Angola
             </span>
